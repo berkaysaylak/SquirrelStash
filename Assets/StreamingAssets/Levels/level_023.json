@@ -1,0 +1,27 @@
+{
+  "levelId": 23,
+  "season": "Autumn",
+  "levelType": "Normal",
+  "tutorial": "",
+  "storyKey": "",
+  "hintKey": "",
+  "moveLimit": 22,
+  "refillLuck": 0.0,
+  "extraMovesConfig": { "amount": 5, "adEnabled": true, "iapSku": "extra_moves_5", "coinCost": 60 },
+  "evolutionRules": { "enabled": true, "persistWithinLevel": true, "spawnPineconeTrigger": true },
+  "goals": [
+    { "type": "Match", "itemId": "Mushroom", "count": 46 },
+    { "type": "BlockerBreak", "itemId": "Bound", "count": 9 },
+    { "type": "BlockerBreak", "itemId": "HardRock", "count": 4 },
+    { "type": "DropToGround", "itemId": "SunShard", "count": 2 }
+  ],
+  "boardItems": [
+    { "itemId": "Acorn", "count": 18 },
+    { "itemId": "Leaf", "count": 18 },
+    { "itemId": "Mushroom", "count": 18 },
+    { "itemId": "Bound", "count": 9, "hp": 2 },
+    { "itemId": "HardRock", "count": 4, "hp": 2 },
+    { "itemId": "SunShard", "count": 2 }
+  ],
+  "treeReward": { "growthType": "Water", "amount": 32 }
+}

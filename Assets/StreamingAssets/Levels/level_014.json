@@ -1,0 +1,24 @@
+{
+  "levelId": 14,
+  "season": "Summer",
+  "levelType": "Normal",
+  "tutorial": "",
+  "storyKey": "",
+  "hintKey": "",
+  "moveLimit": 30,
+  "refillLuck": 0.1,
+  "extraMovesConfig": { "amount": 5, "adEnabled": true, "iapSku": "extra_moves_5", "coinCost": 60 },
+  "evolutionRules": { "enabled": true, "persistWithinLevel": true, "spawnPineconeTrigger": true },
+  "goals": [
+    { "type": "Match", "itemId": "Mushroom", "count": 29 },
+    { "type": "Match", "itemId": "Acorn", "count": 29 },
+    { "type": "BlockerBreak", "itemId": "Ice", "count": 7 }
+  ],
+  "boardItems": [
+    { "itemId": "Acorn", "count": 18 },
+    { "itemId": "Leaf", "count": 18 },
+    { "itemId": "Mushroom", "count": 18 },
+    { "itemId": "Ice", "count": 7, "hp": 2 }
+  ],
+  "treeReward": { "growthType": "Water", "amount": 32 }
+}

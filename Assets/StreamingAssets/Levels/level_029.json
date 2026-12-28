@@ -1,0 +1,25 @@
+{
+  "levelId": 29,
+  "season": "Winter",
+  "levelType": "Normal",
+  "tutorial": "",
+  "storyKey": "",
+  "hintKey": "",
+  "moveLimit": 18,
+  "refillLuck": 0.0,
+  "extraMovesConfig": { "amount": 5, "adEnabled": true, "iapSku": "extra_moves_5", "coinCost": 60 },
+  "evolutionRules": { "enabled": true, "persistWithinLevel": true, "spawnPineconeTrigger": true },
+  "goals": [
+    { "type": "Match", "itemId": "Mushroom", "count": 58 },
+    { "type": "BlockerBreak", "itemId": "Mud", "count": 13 },
+    { "type": "BlockerBreak", "itemId": "Stump", "count": 4 }
+  ],
+  "boardItems": [
+    { "itemId": "Acorn", "count": 18 },
+    { "itemId": "Leaf", "count": 18 },
+    { "itemId": "Mushroom", "count": 18 },
+    { "itemId": "Mud", "count": 13, "hp": 2 },
+    { "itemId": "Stump", "count": 4, "hp": 3 }
+  ],
+  "treeReward": { "growthType": "Water", "amount": 32 }
+}

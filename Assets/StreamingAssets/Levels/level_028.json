@@ -1,0 +1,27 @@
+{
+  "levelId": 28,
+  "season": "Winter",
+  "levelType": "Normal",
+  "tutorial": "",
+  "storyKey": "",
+  "hintKey": "",
+  "moveLimit": 24,
+  "refillLuck": 0.0,
+  "extraMovesConfig": { "amount": 5, "adEnabled": true, "iapSku": "extra_moves_5", "coinCost": 60 },
+  "evolutionRules": { "enabled": true, "persistWithinLevel": true, "spawnPineconeTrigger": true },
+  "goals": [
+    { "type": "Match", "itemId": "Leaf", "count": 56 },
+    { "type": "BlockerBreak", "itemId": "Bound", "count": 11 },
+    { "type": "BlockerBreak", "itemId": "HardRock", "count": 5 },
+    { "type": "DropToGround", "itemId": "WaterDrop", "count": 2 }
+  ],
+  "boardItems": [
+    { "itemId": "Acorn", "count": 18 },
+    { "itemId": "Leaf", "count": 18 },
+    { "itemId": "Mushroom", "count": 18 },
+    { "itemId": "Bound", "count": 11, "hp": 2 },
+    { "itemId": "HardRock", "count": 5, "hp": 2 },
+    { "itemId": "WaterDrop", "count": 2 }
+  ],
+  "treeReward": { "growthType": "Water", "amount": 32 }
+}

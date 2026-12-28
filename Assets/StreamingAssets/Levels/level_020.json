@@ -1,0 +1,25 @@
+{
+  "levelId": 20,
+  "season": "Autumn",
+  "levelType": "Boss_Crow",
+  "tutorial": "",
+  "storyKey": "story_9",
+  "hintKey": "",
+  "moveLimit": 17,
+  "refillLuck": 0.0,
+  "extraMovesConfig": { "amount": 5, "adEnabled": true, "iapSku": "extra_moves_5", "coinCost": 60 },
+  "evolutionRules": { "enabled": true, "persistWithinLevel": true, "spawnPineconeTrigger": true },
+  "goals": [
+    { "type": "Boss", "itemId": "Crow", "count": 35 },
+    { "type": "BlockerBreak", "itemId": "HardRock", "count": 4 },
+    { "type": "BlockerBreak", "itemId": "Ice", "count": 9 }
+  ],
+  "boardItems": [
+    { "itemId": "Acorn", "count": 18 },
+    { "itemId": "Leaf", "count": 18 },
+    { "itemId": "Mushroom", "count": 18 },
+    { "itemId": "HardRock", "count": 4, "hp": 2 },
+    { "itemId": "Ice", "count": 9, "hp": 2 }
+  ],
+  "treeReward": { "growthType": "Water", "amount": 32 }
+}

@@ -1,0 +1,25 @@
+{
+  "levelId": 21,
+  "season": "Autumn",
+  "levelType": "Normal",
+  "tutorial": "",
+  "storyKey": "",
+  "hintKey": "",
+  "moveLimit": 14,
+  "refillLuck": 0.0,
+  "extraMovesConfig": { "amount": 5, "adEnabled": true, "iapSku": "extra_moves_5", "coinCost": 60 },
+  "evolutionRules": { "enabled": true, "persistWithinLevel": true, "spawnPineconeTrigger": true },
+  "goals": [
+    { "type": "Match", "itemId": "Acorn", "count": 42 },
+    { "type": "BlockerBreak", "itemId": "Stump", "count": 3 },
+    { "type": "BlockerBreak", "itemId": "Bound", "count": 9 }
+  ],
+  "boardItems": [
+    { "itemId": "Acorn", "count": 18 },
+    { "itemId": "Leaf", "count": 18 },
+    { "itemId": "Mushroom", "count": 18 },
+    { "itemId": "Stump", "count": 3, "hp": 3 },
+    { "itemId": "Bound", "count": 9, "hp": 2 }
+  ],
+  "treeReward": { "growthType": "Water", "amount": 32 }
+}
