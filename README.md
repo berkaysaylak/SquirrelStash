@@ -53,17 +53,6 @@ Serbest level haritası, mağaza, günlük çark, 7 günlük giriş ödülü, g�
 2. `Assets/Scenes/SampleScene` sahnesini aç.
 3. Game penceresini dikey orana (ör. 16:9 Portrait) al ve Play'e bas.
 
-## Android build
-
-1. `File > Build Profiles > Android` ekranını aç.
-2. Telefona doğrudan kurulacak APK için **Build App Bundle** kapalı, Google Play için açık olmalı.
-3. **Build** ya da **Build And Run**.
-
-Paket adı `com.berkaysaylak.squirrelstash`, IL2CPP, ARM64 ve ARMv7, en düşük Android API 25.
-
-## Proje yapısı
-
-```
 Assets/
   Scripts/Core/        Olaylar, veri modelleri, atomik kayıt, object pool
   Scripts/Gameplay/    Tahta, eşleşme, evrim, hedefler, ekonomi, arayüz, görseller
@@ -118,6 +107,3 @@ Assets/
 
 - Reklam taslaktır: ek hamle düğmesi reklam göstermeden hamle verir.
 - Uygulama içi satın alma yoktur.
-- Google Play için imza anahtarı (keystore) oluşturulmalıdır.
-- Zorluk yalnızca basit bir otomatik oynatıcıyla ayarlandı, gerçek oyuncularla sınanmalıdır.
-- iOS ve Web sürümleri denenmedi.
